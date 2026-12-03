@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wine Chapter Builder"
+  short_description: "Extract, research, teach, and add wine chapters"
+  default_prompt: "Use $wine-chapter-build to extract the requested book chapter, research supporting questions and visuals, and add it using $wine-chapter-design."
