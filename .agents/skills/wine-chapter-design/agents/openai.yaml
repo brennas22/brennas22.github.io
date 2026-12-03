@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wine Chapter Design"
+  short_description: "Editorial lesson layouts and useful illustrations"
+  default_prompt: "Use $wine-chapter-design to design this new wine chapter with content-led layouts, useful illustrations, and responsive behavior."
